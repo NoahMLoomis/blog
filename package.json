@@ -18,7 +18,7 @@
     "dotenv": "^16.4.7",
     "gray-matter": "^4.0.3",
     "leaflet": "^1.9.4",
-    "nodemailer": "^6.9.16",
+    "nodemailer": "^8.0.5",
     "openmeteo": "^1.2.0",
     "slugify": "~1.6.0"
   },
