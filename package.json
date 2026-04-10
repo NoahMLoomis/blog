@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "@sveltejs/adapter-auto": "~3.3.0",
-    "@sveltejs/kit": "~2.8.0",
+    "@sveltejs/kit": "~2.57.1",
     "@sveltejs/vite-plugin-svelte": "~4.0.0",
     "@tailwindcss/vite": "4.0.0-alpha.31",
     "@types/eslint": "~9.6.0",
